@@ -1,6 +1,6 @@
 -- Week 13 answers
 -- Save your INSERT, UPDATE, DELETE, and SELECT statements here.
--- Part 1: Inspect the starting rows
+-- Part 1
 -- Verified: 2 tutors (Grace Hopper, Alan Turing) and 3 students (Ada Lovelace, Katherine Johnson, Marie Curie).
 SELECT * FROM Tutors ORDER BY TutorID;
 SELECT * FROM Students ORDER BY StudentID;
